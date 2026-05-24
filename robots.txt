@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://de.cad-download.com/sitemap.xml
